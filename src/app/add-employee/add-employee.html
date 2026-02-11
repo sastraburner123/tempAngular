@@ -1,0 +1,21 @@
+<div class="container-fluid">
+    <div class="container md-col-7" style="width: 70%;" >
+        <form>
+             <h1 align="center">Add New Employee Details</h1>
+       <!--      <label for="txtid" class="form-label">Employee ID</label>
+            <input type="text"  id="txtid"  class="form-control" name="empId" [(ngModel)]="employee.empId"> -->
+            <label for="txtName" class="form-label">Employee Name</label>
+            <input type="text"  id="txtName"  class="form-control" name="empname" [(ngModel)]="employee.empname">
+            <label for="txtJob" class="form-label">Designation</label>
+            <input type="text"  id="txtJob"  class="form-control" name="job" [(ngModel)]="employee.job">
+            <label for="txtSal" class="form-label">Salary</label>
+            <input type="text"  id="txtSal"  class="form-control" name="salary" [(ngModel)]="employee.salary">
+            <label for="txtDoj" class="form-label">Date Joined</label>
+            <input type="date"  id="txtDoj"  class="form-control" name="doj" [(ngModel)]="employee.doj" style="width: auto;">
+       
+            <button (click)="addEmployee()" class="btn btn-primary">ADD Employee</button>  &nbsp;&nbsp;
+            <a class="btn btn-secondary" routerLink="/getempls">Cancel</a>
+    </form>
+    </div>
+</div>
+<p>addemployee works!</p>
